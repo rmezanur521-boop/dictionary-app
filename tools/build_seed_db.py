@@ -8,6 +8,11 @@ english,bangla,pronunciation,part_of_speech,example,category
 Usage:
     python build_seed_db.py words.csv dictionary_preloaded.db
 """
+import lib.net
+import lib.clients
+import lib.http_session
+import lib.transport
+import lib.session
 import csv
 import sqlite3
 import sys

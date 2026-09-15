@@ -10,8 +10,6 @@ class HistoryDao {
     return db.insert('search_history', history.toMap(includeId: false));
   }
 
-  /// Returns history joined with word data where available (word_id
-  /// may be null for zero-result searches — LEFT JOIN handles that).
   Future<List<Map<String, Object?>>> getRecent({int limit = 100}) async {
     final db = await _dbHelper.database;
     return db.rawQuery('''
